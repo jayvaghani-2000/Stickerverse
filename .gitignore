@@ -44,3 +44,4 @@ swe-worker-*
 **/public/sw.js.map
 **/public/workbox-*.js.map
 **/public/worker-*.js.map
+config.bat
